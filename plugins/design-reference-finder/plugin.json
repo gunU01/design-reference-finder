@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "design-reference-finder",
+  "version": "0.3.0",
+  "description": "Find branding and poster references with visual previews, source links, and AI-ready briefs.",
+  "keywords": [
+    "design",
+    "references",
+    "branding",
+    "posters",
+    "pinterest"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "디자인 레퍼런스 찾기",
+        "shortDescription": "브랜딩·포스터 레퍼런스를 이미지와 출처로 찾기",
+        "defaultPrompt": [
+          "독립서점 여름 포스터 레퍼런스를 찾아줘. 청량하지만 유치하지 않고 한글 타이포 중심으로."
+        ]
+      }
+    }
+  },
+  "author": {
+    "name": "gunU01"
+  },
+  "repository": "https://github.com/gunU01/design-reference-finder"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "design-reference-finder-community",
+  "interface": {
+    "displayName": "Design Reference Finder"
+  },
+  "plugins": [
+    {
+      "name": "design-reference-finder",
+      "source": {
+        "source": "local",
+        "path": "./plugins/design-reference-finder"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
