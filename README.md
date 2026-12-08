@@ -6,13 +6,7 @@
 
 현재 스킬 버전은 **v0.7.0**, 호출명은 **`$design-reference-studio`**입니다. README는 `main` 기준으로 관리합니다.
 
-[빠른 시작](#quick-start) · [사용 예제](#examples) · [작동 방식](#workflow) · [설치 방법](#installation) · [문제 해결](#troubleshooting) · [최신 릴리스](https://github.com/gunU01/design-reference-studio/releases/latest)
-
-## 결과 예시
-
-<img src="docs/images/summer-night-reading.png" width="420" alt="짙은 녹색 바탕에 여름밤, 책을 펴다라는 한글 제목, 열린 책과 밤 창문을 배치한 포스터 생성 예시">
-
-위 이미지는 이 스킬로 레퍼런스를 탐색하고 수정 방향을 정한 뒤 이미지 도구로 만든 예시입니다. 입력한 문구는 `여름밤, 책을 펴다`이며 열린 책과 창문 너머 밤 풍경을 유지했습니다. 수작업 조판이나 편집 가능한 디자인 파일을 뜻하지 않으며, 실행 환경과 모델에 따라 결과는 달라집니다.
+[빠른 시작](#quick-start) · [추천 모델](#recommended-model) · [작동 방식](#workflow) · [설치 방법](#installation) · [문제 해결](#troubleshooting) · [최신 릴리스](https://github.com/gunU01/design-reference-studio/releases/latest)
 
 <a id="quick-start"></a>
 ## 빠른 시작
@@ -30,8 +24,6 @@ https://github.com/gunU01/design-reference-studio/tree/main/plugins/design-refer
 
 ```text
 $design-reference-studio
-독립서점 여름 포스터 레퍼런스 3개를 찾아줘.
-짙은 녹색을 쓰면서도 청량하고, 한글 타이포 중심이면 좋겠어.
 ```
 
 원하는 분야가 명확하지 않으면 **포스터 / UI·UX** 선택을 묻습니다. 요청에 분야가 이미 들어 있으면 바로 진행합니다. 목록에 나타나지 않으면 새 대화를 열거나 Codex를 다시 시작하세요.
@@ -53,6 +45,25 @@ $design-reference-studio
 일반 레퍼런스 결과는 **이미지 + 짧은 제목/ID + 출처 링크**입니다. 기본값은 3개이며 맞는 자료가 적으면 적게 제시합니다. 상세한 추천 이유나 평가표는 요청할 때 설명합니다.
 
 이 저장소에는 검색 서버, 이미지 생성 모델, 크롤러가 포함되어 있지 않습니다. Codex가 사용할 수 있는 도구를 스킬 지침에 따라 활용합니다. 스킬 설치만으로 검색·생성 도구나 유료 서비스 권한이 생기지는 않습니다.
+
+<a id="recommended-model"></a>
+## 추천 모델
+
+**기본 추천은 GPT-6.2 Sol, 추론 수준은 Medium입니다.** 레퍼런스 탐색부터 여러 자료의 비교, 적용 계획, 일반적인 수정까지 이 설정으로 시작하세요.
+
+| 작업 | 추천 설정 | 선택 기준 |
+| --- | --- | --- |
+| 일반 탐색·적용 계획·부분 수정 | **GPT-6.2 Sol · Medium** | 여러 출처를 다루는 일상 작업과 계획에 맞는 기본값 |
+| 복잡한 UI 과업·충돌하는 조건·깊은 비평 | GPT-6.2 Astra · High | 판단할 조건과 단계가 많을 때 선택적으로 사용 |
+| 범위가 명확한 짧은 후속 수정 | GPT-6.2 Sol · Low | 기존 조건을 유지하는 작은 수정에서 대기와 추론량을 줄이는 출발점 |
+
+OpenAI는 Codex의 일반 작업에 Sol을, 복잡한 프로젝트에는 Astra를 권장합니다. 이 스킬은 그 안내와 작업 범위를 고려해 위 설정을 추천합니다. 특정 설정의 우수성을 이 스킬로 비교 측정한 결과는 아닙니다. Sol은 Standard 속도 기준으로 Astra보다 토큰당 크레딧 소모가 적다고 안내되어 있지만, 전체 사용량은 입력 이미지·검색 결과·대화 길이·생성 횟수에 따라 달라집니다. 실제 절감률은 보장하지 않습니다.
+
+Codex 앱의 모델 선택 메뉴에서 모델과 추론 수준을 고르세요. CLI에서는 `/model`에서 바꿀 수 있습니다. 이 스킬이 계정이나 전역 설정을 자동으로 바꾸지는 않습니다. 모델 제공 여부와 선택 가능한 수준은 플랜·클라이언트·워크스페이스 정책에 따릅니다.
+
+**이미지 생성은 별도입니다.** Sol이나 Astra를 선택했다는 사실만으로 이미지 생성 도구가 활성화되지는 않습니다. 실제 포스터 생성·편집에는 실행 환경이 제공하는 이미지 도구를 사용하며, 이 스킬은 그 도구 내부의 이미지 모델을 고정하지 않습니다.
+
+확인일: 2026-12-08. 근거: [Codex 모델 안내](https://learn.chatgpt.com/docs/models?surface=cli), [OpenAI 모델 선택 가이드](https://developers.openai.com/api/docs/guides/model-selection).
 
 <a id="requirements"></a>
 ## 필요한 환경
@@ -124,72 +135,6 @@ codex plugin list
 
 업데이트할 때도 기존 파일을 먼저 비교하세요. 설치 도구가 이미 존재하는 폴더를 거부하면 폴더를 곧바로 삭제하지 말고 Codex에 비교·백업·이전을 요청하세요.
 
-<a id="examples"></a>
-## 사용 예제
-
-다음 프롬프트는 복사해서 사용할 수 있습니다. 생성 도구와 실제 검색 결과에 따라 결과는 달라집니다.
-
-### 포스터 레퍼런스와 초안
-
-```text
-$design-reference-studio
-독립서점의 여름 심야 독서회 포스터 레퍼런스 3개를 찾아줘.
-
-짙은 녹색을 쓰면서도 청량하고, 한글 타이포가 중심이면 좋겠어.
-열린 책과 창문 너머 밤 풍경이 주제야.
-숲이나 나뭇잎만으로 분위기를 대신하지는 말아줘.
-
-어떤 요소를 어디에 적용할지 짧게 정리하고 이미지 초안도 만들어줘.
-문구는 “여름밤, 책을 펴다”만 사용해. 날짜·장소·로고는 넣지 마.
-```
-
-주제와 시각적 분위기를 함께 적으면 일부 키워드에만 치우치는 일을 줄일 수 있습니다. 사용할 문구와 제외할 정보도 알려주세요.
-
-### UI·UX 레퍼런스
-
-```text
-$design-reference-studio
-재고 관리 웹앱의 일괄 편집 화면 레퍼런스 3개를 찾아줘.
-
-여러 상품을 선택해 수량과 상태를 바꾸고 한꺼번에 저장하거나 취소하는 과업이야.
-장시간 쓰는 업무 화면이라 정보는 조밀하되 수정 중인 항목이 잘 구분되면 좋겠어.
-화면 구조와 저장·취소 패턴을 먼저 보고, 색감은 보조로 참고해줘.
-```
-
-UI·UX에서는 업종과 색만 적기보다 **누가 어떤 화면에서 무엇을 하는지** 알려주는 편이 유용합니다. 참고 자료가 정적 이미지라면 버튼의 실제 동작이나 사용성이 확인된 것으로 취급하지 않습니다.
-
-### 기존 초안의 일부만 수정
-
-앞서 생성한 이미지가 있거나 편집 대상 이미지를 첨부한 상태에서 사용합니다.
-
-```text
-건물과 창문 위치, 제목, 프레이밍은 유지하고
-왼쪽 위 여백에 어두운 나뭇잎만 추가해줘.
-건물의 형태나 네온 배치는 바꾸지 마.
-```
-
-새로운 검색보다 기존 이미지 편집을 우선합니다. 생성 도구가 모든 픽셀이나 기하를 정확히 보존한다고 보장하지는 않습니다.
-
-### 인공적으로 보이는 표현 다듬기
-
-```text
-이 초안에서 인공적으로 보이는 부분을 실제 이미지 근거로 최대 3개만 짚어줘.
-제목과 주제는 유지하고, 재질이 섞인 부분이나 불필요한 광택을 정리해줘.
-특정 스타일을 무조건 금지하지 말고 이번 디자인에 맞게 판단해줘.
-```
-
-고정된 “AI 티 제거” 문구보다 어느 위치의 어떤 표현을 바꿀지 구체화합니다. 결과가 덜 인공적으로 느껴지는지는 미감에 관한 판단입니다.
-
-### 선택한 레퍼런스를 브리프로 내보내기
-
-```text
-ref-01은 구도, ref-02는 타이포, ref-03은 색감만 참고해서
-다른 AI에 전달할 Markdown 브리프와 references.json을 내보내줘.
-사용할 문구와 제외 조건, 실제 출처 링크를 포함해줘.
-```
-
-ID는 실제로 제시된 값으로 바꿔주세요. 기본 내보내기는 텍스트입니다. 링크를 적었다는 사실만으로 다른 AI에 이미지가 첨부되지는 않습니다. 이미지 파일 첨부는 대상 도구의 지원과 이용 권한을 따로 확인합니다.
-
 <a id="workflow"></a>
 ## 작동 방식
 
@@ -259,18 +204,18 @@ Impeccable의 전체 critique·detector, 자동 접근성 인증, 한글 조판 
 
 ```bash
 python3 plugins/design-reference-studio/skills/design-reference-studio/scripts/lookup_ui_guidance.py \
-  "bulk edit validation" --domain ux
+  "<query>" --domain ux
 ```
 
 다른 위치에 설치했다면 실제 경로를 명시합니다.
 
 ```bash
 python3 plugins/design-reference-studio/skills/design-reference-studio/scripts/lookup_ui_guidance.py \
-  "bulk edit validation" --domain ux \
+  "<query>" --domain ux \
   --skill-dir /absolute/path/to/ui-ux-pro-max
 ```
 
-지원 도메인은 `ux`, `product`, `style`, `color`, `typography`입니다. 검색 결과는 최대 3개이며 출력 일부가 축약될 수 있습니다. 어댑터는 알려진 프로젝트·사용자 스킬 경로를 확인합니다. 전체 DB를 모델 컨텍스트에 넣거나 디자인 시스템을 생성·저장하지 않습니다.
+`<query>`를 확인할 UI 과업이나 문제로 바꿔 실행하세요. 지원 도메인은 `ux`, `product`, `style`, `color`, `typography`입니다. 검색 결과는 최대 3개이며 출력 일부가 축약될 수 있습니다. 어댑터는 알려진 프로젝트·사용자 스킬 경로를 확인합니다. 전체 DB를 모델 컨텍스트에 넣거나 디자인 시스템을 생성·저장하지 않습니다.
 
 | 반환 상태 | 의미와 처리 |
 | --- | --- |
@@ -334,7 +279,6 @@ plugins/design-reference-studio/
     └── tests/
         ├── test_check_references.py
         └── test_lookup_ui_guidance.py
-docs/images/summer-night-reading.png
 ```
 
 `SKILL.md`는 진입·분기를 담당합니다. `references`는 해당 단계에서만 읽는 지침, `scripts`는 반복 가능한 검사·조회, `tests`는 그 코드의 회귀 검사입니다. 지침 문서는 영어로 작성했고 응답은 사용자 언어를 따릅니다.
@@ -376,4 +320,4 @@ python3 scripts/check_references.py /absolute/path/to/references.json
 
 외부 스킬의 검토 출처·커밋·각 적용 범위는 [integration-sources.md](plugins/design-reference-studio/skills/design-reference-studio/references/integration-sources.md)에 기록했습니다. 외부 코드를 복사하거나 배포할 때는 해당 파일의 라이선스·NOTICE·약관을 별도로 확인해야 합니다. 이 저장소의 라이선스 상태와 외부 도구의 조건은 서로 다릅니다.
 
-검색 레퍼런스 이미지의 권리는 각 출처에 따릅니다. README의 포스터 예시는 생성 이미지이며 검색한 원작 이미지를 그대로 첨부한 것이 아닙니다. 공유 릴리스에는 개인 브라우저 세션, 검색 이미지 원본, 비공개 프로젝트 기록을 포함하지 않습니다.
+검색 레퍼런스 이미지의 권리는 각 출처에 따릅니다. 공유 릴리스에는 개인 브라우저 세션, 검색 이미지 원본, 비공개 프로젝트 기록을 포함하지 않습니다.
