@@ -12,7 +12,7 @@ For poster composition, read [poster-composition](poster-composition.md) before 
 
 ## Execute and stop
 
-At generation time read the available image skill and use the host tool. Inspect an existing edit target and pass it as input. Distinguish attached reference images from textual observations; do not claim unseen inputs. If unavailable, state it once and deliver the plan/prompt; no silent paid/API fallback.
+At generation time read the available image skill and use the host tool. Inspect an existing edit target and pass it as input. For poster drafts, pass the inspected layout reference through the tool's supported reference-image input when available. Identify each supplied image as a layout reference or edit target, and name which relationships to borrow and which brief conditions to preserve. Keep supporting observations in the prompt unless a second image fills a specific gap. If the reference image cannot be passed, proceed with its observed layout in text and briefly disclose that fallback. If generation is unavailable, deliver the plan or prompt and state the limitation once. Paid or API fallbacks require user authorization.
 
 Generate one draft, then inspect. A core failure allows one targeted corrective edit by default, preserving accepted elements. If that failure remains or the property cannot be verified, stop and disclose it. Further iterations require a new user request or explicitly larger scope. This is an instruction limit, not a coded counter.
 
