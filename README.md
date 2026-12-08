@@ -6,7 +6,7 @@
 
 현재 스킬 버전은 **v0.8.0**, 호출명은 **`$design-reference-studio`**입니다. README는 `main` 기준으로 관리합니다.
 
-[빠른 시작](#quick-start) · [추천 모델](#recommended-model) · [작동 방식](#workflow) · [설치 방법](#installation) · [문제 해결](#troubleshooting) · [최신 릴리스](https://github.com/gunU01/design-reference-studio/releases/latest)
+[빠른 시작](#quick-start) · [포스터 예시](#poster-example) · [추천 모델](#recommended-model) · [작동 방식](#workflow) · [설치 방법](#installation) · [문제 해결](#troubleshooting) · [최신 릴리스](https://github.com/gunU01/design-reference-studio/releases/latest)
 
 <a id="quick-start"></a>
 ## 빠른 시작
@@ -27,6 +27,22 @@ $design-reference-studio
 ```
 
 원하는 분야가 명확하지 않으면 **포스터 / UI·UX** 선택을 묻습니다. 요청에 분야가 이미 들어 있으면 바로 진행합니다. 목록에 나타나지 않으면 새 대화를 열거나 Codex를 다시 시작하세요.
+
+<a id="poster-example"></a>
+## 포스터 예시 — 막차가 지난 자리
+
+<img src="docs/images/last-bus-poster.jpg" width="400" alt="찢긴 종이에 손글씨 제목이 있고, 그 아래에 비가 그친 밤의 빈 버스 정류장과 골목이 보이는 세로 포스터">
+
+**요청 요약**
+
+```text
+$design-reference-studio
+첨부한 포스터의 느낌을 참고해서 독립영화 상영회 포스터를 만들어줘.
+비가 그친 여름밤, 도로 건너편에서 본 빈 정류장이 주제야.
+짙은 청록과 젖은 아스팔트의 회색을 쓰고, 문구는 “막차가 지난 자리”만 넣어줘.
+```
+
+첨부한 기준 포스터를 ImageGen에 전달했습니다. 손글씨가 놓인 종이와 아래 풍경이 맞닿는 구성을 가져와, 찢긴 승차권 아래로 여름밤의 골목과 정류장이 이어지게 했습니다. [기준작 《윤희에게》 포스터 출처](https://magazine.beattitude.kr/visual-portfolio/parksiiyoung/#:~:text=윤희에게)
 
 <a id="capabilities"></a>
 ## 할 수 있는 일
