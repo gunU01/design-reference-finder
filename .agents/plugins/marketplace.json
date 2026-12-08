@@ -1,14 +1,14 @@
 {
-  "name": "design-reference-finder-community",
+  "name": "design-reference-studio-community",
   "interface": {
-    "displayName": "Design Reference Finder"
+    "displayName": "Design Reference Studio"
   },
   "plugins": [
     {
-      "name": "design-reference-finder",
+      "name": "design-reference-studio",
       "source": {
         "source": "local",
-        "path": "./plugins/design-reference-finder"
+        "path": "./plugins/design-reference-studio"
       },
       "policy": {
         "installation": "AVAILABLE",

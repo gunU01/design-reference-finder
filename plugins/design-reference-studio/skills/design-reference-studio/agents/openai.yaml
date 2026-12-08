@@ -1,0 +1,4 @@
+interface:
+  display_name: "디자인 레퍼런스 스튜디오"
+  short_description: "포스터·UI/UX 선택형 레퍼런스 탐색과 적용 계획·이미지 초안"
+  default_prompt: "$design-reference-studio 포스터와 UI·UX 중 분야를 고른 뒤 레퍼런스를 찾고 싶어."

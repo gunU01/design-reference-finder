@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "design-reference-studio",
+  "version": "0.6.1",
+  "description": "Find poster and UI/UX references, plan their application, and create or refine image drafts when requested.",
+  "keywords": [
+    "design",
+    "references",
+    "posters",
+    "uiux",
+    "pinterest"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "디자인 레퍼런스 스튜디오",
+        "shortDescription": "포스터·UI/UX 레퍼런스 탐색과 적용 계획·이미지 초안",
+        "defaultPrompt": [
+          "포스터와 UI·UX 중 분야를 고른 뒤 레퍼런스를 찾고 싶어."
+        ]
+      }
+    }
+  },
+  "author": {
+    "name": "gunU01"
+  },
+  "repository": "https://github.com/gunU01/design-reference-studio"
+}
