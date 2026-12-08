@@ -2,7 +2,7 @@
 name: design-reference-studio
 description: Find visual references for posters or UI/UX, with source-linked images and optional application plans or image drafts.
 metadata:
-  version: "0.6.1"
+  version: "0.7.0"
 ---
 
 # Design Reference Studio
@@ -23,6 +23,7 @@ Reuse these conditions through search, application and checking. Feedback update
 - **Refine:** reuse references; search only for a gap caused by changed requirements.
 - **Apply / draft / edit:** read [compose-and-draft](references/compose-and-draft.md) for reference-to-element mapping, change/preserve contract and checks. Local edits skip search and search guides when existing context suffices.
 - **Present:** read [presentation](references/presentation.md) once. Default: 3 images, each stable ID/title and actual source link. Keep selection reasoning internal unless asked.
+- **Specialist output:** only for requested interaction checks or editable/prototype output, read [specialist-output](references/specialist-output.md).
 - **Export:** only on request read [output-contract](references/output-contract.md) and run its checker. Ordinary chat needs no JSON.
 
 ## Economy defaults
@@ -33,3 +34,5 @@ Reuse these conditions through search, application and checking. Feedback update
 - Use bounded search/DOM output for navigation and screenshots for visual judgment; avoid duplicate full-page dumps. Keep source/image checks despite the budget.
 - Retain compact state, selected references, delivery status and latest material failure; drop verbose rejected-candidate logs. No repeated summaries or token counters.
 - Default output is cards plus a short necessary limitation. Generate only when requested. State tool limits once; do not invent references. Budgets are instructions, not enforced counters.
+
+Maintenance only: [integration provenance](references/integration-sources.md).

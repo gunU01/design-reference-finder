@@ -8,6 +8,8 @@ Identify the product's core user task, target screen/flow, platform and any visu
 
 Search task + screen/pattern first, then visual direction. For example, `inventory bulk edit table UI` before `dark green dashboard`. Prefer actual product screens, public demos and documented flows; use design portfolios and Pinterest for visual support. Do not force every platform into the search budget. Access-blocked products can be replaced with public case studies, with evidence limits made clear.
 
+If a task/pattern decision needs support, read [ui-guidance](ui-guidance.md) for optional local lookup. Keep actual reference discovery separate.
+
 ## Select and apply
 
 - At least one anchor must address the core task/pattern, even from another industry. Domain resemblance alone is weak evidence. Supplement with layout, navigation, density, color or typography references.
