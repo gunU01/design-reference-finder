@@ -330,8 +330,8 @@ When reporting a problem, include the prompt, environment, expected behavior, an
 <a id="license"></a>
 ## License and third-party material
 
-The repository currently has no project license. Public visibility does not grant an open-source license.
+The project's own code, skill instructions, documentation, and example files are available under the BSD Zero Clause License (0BSD). This grant also covers the project's own files in previously published release archives. You can use, copy, modify, and redistribute them for any purpose, including commercially, without an attribution requirement. [License text](LICENSE)
 
 The integration notes list third-party sources, pinned commits, and what the skill uses from each. Check the relevant licenses, notices, and terms before copying or distributing third-party material. [Integration sources](plugins/design-reference-studio/skills/design-reference-studio/references/integration-sources.md)
 
-Reference images are subject to their sources' rights and terms. The release archive contains the project's skill files. Private browser sessions, original images found through search, and private project records stay outside the archive.
+Third-party reference images remain subject to their sources' rights and terms. The release archive contains the project's skill files. Private browser sessions, original images found through search, and private project records stay outside the archive.
