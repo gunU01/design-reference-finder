@@ -4,7 +4,7 @@ A Codex skill for finding real poster and UI/UX references and applying them to 
 
 Describe your project or the look you want. The skill returns reference images with source links and can propose a layout, generate a draft, or make a targeted revision on request. Poster work focuses on the subject, typography, and composition, with attention to Hangul when the brief calls for it. UI/UX work focuses on the user task and how the interface behaves.
 
-Current skill version is **v0.8.0**. Run it with **`$design-reference-studio`**. This README is maintained on `main`.
+Current skill version is **v0.8.1**. Run it with **`$design-reference-studio`**. This README is maintained on `main`.
 
 [Quick start](#quick-start) · [Poster example](#poster-example) · [Recommended models](#recommended-model) · [Workflow](#workflow) · [Installation](#installation) · [Troubleshooting](#troubleshooting) · [Latest release](https://github.com/gunU01/design-reference-studio/releases/latest)
 

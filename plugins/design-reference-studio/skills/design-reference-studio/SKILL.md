@@ -2,7 +2,7 @@
 name: design-reference-studio
 description: Find visual references for posters or UI/UX, with source-linked images and optional application plans or image drafts.
 metadata:
-  version: "0.8.0"
+  version: "0.8.1"
 ---
 
 # Design Reference Studio
